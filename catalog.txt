@@ -1,0 +1,9 @@
+Book:Ghaida Asiri:9780132350884:5
+Clean Code:Robert C. Martin:9780132350884:3
+Design Patterns:Erich Gamma:9780201633610:4
+Effective Java:Joshua Bloch:9780134685991:5
+Introduction to Algorithms:Thomas H. Cormen:9780262033848:2
+New Java Book:Some Author:9781111111111:3
+New Java Book:Ibrahim Author:9781111111111:1
+New Java Book:Some Author:9781111111111:3
+New Java Book:Ibrahim Author:9781111111111:1
